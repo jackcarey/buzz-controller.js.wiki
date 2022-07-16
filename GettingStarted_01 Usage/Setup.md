@@ -10,6 +10,7 @@ To start listening for gamepads, include the library and run the `search()` func
 ```javascript
 // index.html
 <script src="js/Controller.min.js"></script>
+<script src="js/BuzzController.min.js"></script>
 
 // main.js
 Controller.search();

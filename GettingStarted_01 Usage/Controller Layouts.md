@@ -66,12 +66,12 @@ Most controllers conforming to this layout will support most of the [named input
 
 ## Other Layouts
 
-**Controller.layouts.js** offers the following additional layout (with a goal of adding more over time):
+**Controller.layouts.js** offers the following additional layouts:
 
+* Wired PS2 Buzz Controller
 * Xbox One Wired Controller[<sup>1</sup>](#notes) — *Mac* (using the [[XBox 360 Controller Driver|https://github.com/360Controller/360Controller/]])
 
 Documentation on creating layouts for other non-standard gamepads will be coming in the future.
-
 
 ###### Notes:
 <sup>1</sup> Microsoft provides official support for Xbox Controllers on Windows but not Mac. The provided Xbox One Wired Controller layout for Mac is only tested with one specific third-party driver and likely doesn't work correctly with any others, although support could be added.
