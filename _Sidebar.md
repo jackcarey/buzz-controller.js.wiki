@@ -47,6 +47,10 @@
 [[settings.clear()|settings.clear()]]  
 [[settings.update()|settings.update()]]  
 
+[comment]: # (API_05)
+### [[Buzz Lights|Buzz Lights]]
+[[Buzz Lights|Buzz Lights]]
+
 [comment]: # (Contrib_00)
 ## Contributing
 → **[[Grunt Tasks|Grunt Tasks]]**  

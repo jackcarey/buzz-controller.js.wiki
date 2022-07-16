@@ -1,7 +1,12 @@
 [[images/buzz_controller_js_logo.png]]
 
+This wiki serves as a back-up to the original [Controller.js wiki](https://github.com/samiare/Controller.js/wiki) *and* details how to use the lights in Buzz controllers.
+
 **Controller.js** is built to handle the busy-work associated with using the Gamepad API make it easier to use for non-gaming purposes. It has three main features:
 
+# 0. BuzzController class
+
+The `BuzzController` class matches the `Controller` interface. It can be used as a drop-in replacement so you should refer to the `Controller` documentation for anything unrelated to the lights.
 
 # 1.
 ### An event-driven interface
@@ -40,7 +45,7 @@ A challenge of working with gamepads is the number and variety of devices that e
 → **[[The Controller Object|The Controller Object]]**  
 → **[[Controller Instances|Controller Instances]]**  
 → **[[Controller Settings|Controller Settings]]**  
-
+→ **[[Buzz Controller Lights|Buzz Lights]]**
 
 [comment]: # (Contrib_00)
 # Contributing *(in progress)*
