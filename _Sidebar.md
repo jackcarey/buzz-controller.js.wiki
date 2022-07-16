@@ -15,10 +15,6 @@
 ### [[BuzzController|BuzzController]]
 
 [[setLights|BuzzController#setLights]]
-[[animateLights|BuzzController#animateLights]]
-[[transformLights|BuzzController#transformLights]]
-[[lightPresets|BuzzController#lightPresets]]
-
 
 [comment]: # (API_01)
 ### [[Event Model|Event Model]]  
