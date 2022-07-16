@@ -14,10 +14,10 @@
 [comment]: # (API_05)
 ### [[Buzz Lights|Buzz Lights]]
 
-- [[setLights()|Buzz Lights#setLights()]]
-- [[animateLights()|Buzz Lights#animateLights()]]
-- [[transformLights()|Buzz Lights#transformLights()]]
-- [[lightPresets()|Buzz Lights#lightPresets()]]
+[[setLights()|Buzz Lights#setLights()]]
+[[animateLights()|Buzz Lights#animateLights()]]
+[[transformLights()|Buzz Lights#transformLights()]]
+[[lightPresets()|Buzz Lights#lightPresets()]]
 
 
 [comment]: # (API_01)
