@@ -8,9 +8,16 @@
 [[Controller Layouts|Controller Layouts]]  
 [[Configuring Settings|Configuring Settings]]  
 
-
 [comment]: # (API_00)
 ## Explore the API
+
+[comment]: # (API_05)
+### [[Buzz Lights|Buzz Lights]]
+[[setLights()|Buzz Lights#setLights()]]
+[[animateLights()|Buzz Lights#animateLights()]]
+[[transformLights()|Buzz Lights#transformLights()]]
+[[lightPresets()|Buzz Lights#lightPresets()]]
+
 
 [comment]: # (API_01)
 ### [[Event Model|Event Model]]  
@@ -46,10 +53,6 @@
 [[settings.list()|settings.list()]]  
 [[settings.clear()|settings.clear()]]  
 [[settings.update()|settings.update()]]  
-
-[comment]: # (API_05)
-### [[Buzz Lights|Buzz Lights]]
-[[Buzz Lights|Buzz Lights]]
 
 [comment]: # (Contrib_00)
 ## Contributing
