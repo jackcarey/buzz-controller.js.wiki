@@ -12,12 +12,12 @@
 ## Explore the API
 
 [comment]: # (API_05)
-### [[Buzz Lights|Buzz Lights]]
+### [[BuzzController|BuzzController]]
 
-[[setLights()|Buzz Lights#setLights()]]
-[[animateLights()|Buzz Lights#animateLights()]]
-[[transformLights()|Buzz Lights#transformLights()]]
-[[lightPresets()|Buzz Lights#lightPresets()]]
+[[setLights|BuzzController#setLights]]
+[[animateLights|BuzzController#animateLights]]
+[[transformLights|BuzzController#transformLights]]
+[[lightPresets|BuzzController#lightPresets]]
 
 
 [comment]: # (API_01)
