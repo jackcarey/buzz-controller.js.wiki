@@ -1,4 +1,4 @@
-[[images/logo.png]]
+[[images/buzz_controller_js_logo.png]]
 
 **Controller.js** is built to handle the busy-work associated with using the Gamepad API make it easier to use for non-gaming purposes. It has three main features:
 
