@@ -18,6 +18,6 @@ Uses a 4 bit binary number (0-15) to represent the state of each light from P1 t
 # lights_supported
 
 ```
-BuzzController.lights_supported
+let supported = BuzzController.lights_supported
 ```
 Returns a boolean value for whether or not HID control is supported, for the lights.
