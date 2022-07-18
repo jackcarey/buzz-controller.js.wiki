@@ -15,6 +15,7 @@
 ### [[BuzzController|BuzzController]]
 
 [[lights|BuzzController#lights]]
+[[lights_supported|BuzzController#lights_supported]]
 
 [comment]: # (API_01)
 ### [[Event Model|Event Model]]  
